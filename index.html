@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lilian Mattew | Portfolio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" type="image/png" href="/assets/img/lm.png">
+
+
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+
+<body data-theme="light">
+    <canvas id="bg-animation"></canvas>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container d-flex justify-content-between align-items-center py-3 position-fixed">
+            <!-- LOGO -->
+            <a href="index.html" class="logo"> <img src="/assets/img/lilymatt.png" alt="" width="12%" height=""></a>
+
+
+            <!-- TOGGLE BUTTON (hamburger only on mobile) -->
+            <button class="navbar-toggler" type="button">
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+            </button>
+            <!-- NAVIGATION -->
+            <nav class="nav-menu d-flex flex-column flex-lg-row gap-3 ">
+                <a href="#index" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+
+            </nav>
+
+
+            <!-- CONTACT + THEME -->
+            <div class="d-flex align-items-center gap-2">
+                <a href="#contact" class="btn btn-primary">Contact</a>
+                <button id="theme-toggle" class="theme-btn"><i class="fa-solid fa-moon"></i></button>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- HERO -->
+    <section class="hero d-flex align-items-center" id="portfolio">
+        <div class="container text-center text-lg-start">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <h1>Hello, I'm <span class="accent-text">Lilian Matthew</span></h1>
+                    <p class="lead">
+                        I am a passionate Web Developer who builds modern, responsive, and user-friendly websites.
+                        I focus on creating clean designs and smooth user experiences.
+                        I specialize in creating fast, elegant, and user-friendly websites and web apps using Html, CSS,
+                        JS, Bootstrap, Laravel,
+                        PHP and MySQL.
+                    </p>
+                    <p>
+                        My mission is to turn ideas into interactive digital products that don’t just
+                        look good, but also <em>deliver real value</em>. From landing pages
+                        to full-scale web applications, I create website that looks good on
+                        <strong>phones, tablets, and desktops</strong>.
+                    </p>
+                    <a href="" class="btn btn-primary mt-3" id="contact">Hire Me</a>
+                </div>
+                <div class="col-lg-6 text-center" data-aos="fade-left">
+                    <div class="hero-image">
+                        <img src="assets/img/IMG_5463.JPG" alt="Lilian Mattew">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="about-section" id="about" data-aos="fade-up">
+        <div class="container align-items-center text-center text-lg-start">
+            <h2 class="about-title">About Me</h2>
+            <p class="about-text">
+                I am a passionate web developer who loves turning ideas into beautiful and functional websites.
+                I enjoy building responsive, fast, and user-friendly web experiences using modern tools and clean code.
+            </p>
+            <p class="about-text">
+                I focus on creating websites that look great on all devices and give users a smooth and enjoyable
+                experience.
+                I’m constantly learning and improving my skills to become better every day.
+            </p>
+
+        </div>
+    </div>
+
+    <section class="services py-5 mt-3" id="services" data-aos="fade-right" data-bs-toggle="200">
+        <div class="container">
+            <h1 class="text-center">My Services <br>-----</h1>
+            <div class="row g-4">
+
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="service-card text-center p-4 h-100">
+                        <i class="fa-solid fa-code service-icon"></i>
+                        <h3 class="service-title mt-3">Web Development</h3>
+                        <p class="service-description">
+                            Building responsive and modern websites using the latest technologies.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="service-card text-center p-4 h-100">
+                        <i class="fa-solid fa-paintbrush service-icon"></i>
+                        <h3 class="service-title mt-3">UI Design</h3>
+                        <p class="service-description">
+                            Creating beautiful and intuitive user interfaces for web applications.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="service-card text-center p-4 h-100">
+                        <i class="fa-solid fa-mobile-screen service-icon"></i>
+                        <h3 class="service-title mt-3">Responsive Design</h3>
+                        <p class="service-description">
+                            Making websites look perfect on phones, tablets, and desktops.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="row g-4 mt-5">
+
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="service-card text-center p-4 h-100">
+                        <i class="fa-regular fa-file-lines service-icon"></i>
+                        <h3 class="service-title mt-3">Landing Pages</h3>
+                        <p class="service-description">
+                            I create clean, modern, and fully responsive landing pages using the latest web
+                            technologies.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="service-card text-center p-4 h-100">
+                        <i class="fa-solid fa-cart-shopping service-icon"></i>
+                        <h3 class="service-title mt-3">E-commerce Websites</h3>
+                        <p class="service-description">
+                            I build e-commerce websites that allow businesses to showcase products and enable customers
+                            to place orders easily.
+
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="service-card text-center p-4 h-100">
+                        <i class="fa-solid fa-business-time service-icon"></i>
+                        <h3 class="service-title mt-3">Business Portfolio</h3>
+                        <p class="service-description">
+                            I design professional business portfolio websites that highlight your brand and clearly show
+                            what you offer.
+
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div class="skill-section py-5" id="skills" data-aos="fade-up" data-bs-toggle="100">
+        <div class="container">
+            <h1 class="skill-title text-center">Skills <br>-----</h1>
+
+            <div class="skills">
+                <div class="skill-item" data-aos="fade-right">
+                    <h3>HTML5</h3>
+                    <div class="progress">
+                        <div class="progress-bar" style="width: 90%;"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item" data-aos="fade-left">
+                    <h3>CSS3</h3>
+                    <div class="progress">
+                        <div class="progress-bar" style="width: 80%;"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item" data-aos="fade-right">
+                    <h3>BOOTSTRAP</h3>
+                    <div class="progress">
+                        <div class="progress-bar" style="width: 95%;"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item" data-aos="fade-left">
+                    <h3>JAVASCRIPT</h3>
+                    <div class="progress">
+                        <div class="progress-bar" style="width: 70%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item" data-aos="fade-right">
+                    <h3>GIT & GITHUB</h3>
+                    <div class="progress">
+                        <div class="progress-bar" style="width: 80%;"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item" data-aos="fade-left">
+                    <h3>REACT</h3>
+                    <div class="progress">
+                        <div class="progress-bar" style="width: 50%;"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item" data-aos="fade-right">
+                    <h3>TAILWIND CSS</h3>
+                    <div class="progress">
+                        <div class="progress-bar" style="width: 60%;"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item" data-aos="fade-left">
+                    <h3>PHP – LARAVEL</h3>
+                    <div class="progress">
+                        <div class="progress-bar" style="width: 85%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <section class="portfolio py-5" id="projects">
+        <div class="container">
+            <h2 class="text-center mb-5">My Work <br>-----</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="portfolio-card">
+                        <img src="assets/img/IMG_7819.PNG" alt="Project 1">
+                        <h3>LipsByLily</h3>
+                        <p>A website for a beauty brand specializing in lip products.</p>
+                        <a href="https://lipsbylily.vercel.app/" class="btn btn-primary">Live Demo</a>
+                    </div>
+                </div>
+                <!-- repeat other projects -->
+                <div class="col-md-4">
+                    <div class="portfolio-card">
+                        <img src="assets/img/IMG_7818.PNG" alt="Project 1">
+                        <h3>DreamComeTrue</h3>
+                        <p>A website for a yoga studio.</p>
+                        <a href="https://dreamcometrue-ykpb.vercel.app/" class="btn btn-primary">Live Demo</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="portfolio-card">
+                        <img src="assets/img/IMG_7815.PNG" alt="Project 1">
+                        <h3>CodeSphere</h3>
+                        <p>A website built for developers to connect.</p>
+                        <a href="https://codesphere-phi.vercel.app/" class="btn btn-primary">Live Demo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <div id="contact">
+        <div class="container text-center">
+
+            <h2>Intrested in working together?</h2>
+            <a href="contact" class="btn btn-primary">Get in touch</a>
+
+        </div>
+    </div>
+    <section class="contact-form-section py-5">
+        <canvas id="bg-animation"></canvas>
+
+        <div class="container">
+
+            <form id="contact-form" class="contact-form mx-auto" style="max-width: 500px;">
+                <div class="form-group mb-3">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="your_name" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="your_email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="your_message" placeholder="Type your message" rows="5"
+                        required></textarea>
+                </div>
+
+                <!-- Submit button -->
+                <button type="button" id="contact-submit" class="btn btn-primary">Send Message</button>
+
+
+                <!-- Success message -->
+                <div id="success-box" class="hidden mt-3">
+                    <p>Your message has been sent successfully! 🎉</p>
+                </div>
+
+            </form>
+        </div>
+    </section>
+
+
+    <footer class=" pt-4 mt-5">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-4 mb-3">
+                    <h5 class=" fw-bold">LILIAN'S PORTFOLIO</h5>
+                    <p> I am a passionate web developer who loves turning ideas into beautiful and functional websites.
+                    </p>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <h5 class="">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#home" class=" text-decoration-none">Home</a></li>
+                        <li><a href="#about" class=" text-decoration-none">About</a></li>
+                        <li><a href="#services" class=" text-decoration-none">Services</a></li>
+                        <li><a href="#portfolio" class=" text-decoration-none">Portfolio</a></li>
+                        <li><a href="#contact" class=" text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <h6 class="">Follow Us</h6>
+                    <a href="https://www.instagram.com/lil_webdev/" class=" me-3"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@lil_tech8?_r=1&_t=ZS-91xqRKFXsCj\" class=" me-3"><i
+                            class="fab fa-tiktok"></i></a>
+                    <a href="https://www.facebook.com/share/17VD" class=" me-3"><i class="fab fa-facebook"></i></a>
+                    <p class="mt-3">Email:<a href="lilianmatthew932@gmail.com" class="">lilianmatthew932@gmail.com</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="text-center border-top border-secondary pt-3 mt-3">
+            <small>&copy; 2025 LILIAN. All rights reserved.</small>
+        </div>
+
+        <div id="preloader"></div>
+    </footer>
+
+
+
+
+    <!-- SCRIPTS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init();
+
+
+
+        // Dark/Light Toggle
+        const toggleButton = document.getElementById('theme-toggle');
+        const body = document.body;
+
+        toggleButton.addEventListener('click', () => {
+            if (body.getAttribute('data-theme') === 'light') {
+                body.setAttribute('data-theme', 'dark');
+                toggleButton.innerHTML = '<i class="fa-solid fa-sun"></i>';
+            } else {
+                body.setAttribute('data-theme', 'light');
+                toggleButton.innerHTML = '<i class="fa-solid fa-moon"></i>';
+            }
+        });
+    </script>
+    <script>
+        const canvas = document.getElementById('bg-animation');
+        const ctx = canvas.getContext('2d');
+
+        let particlesArray;
+
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+
+        window.addEventListener('resize', function () {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            initParticles();
+        });
+
+        class Particle {
+            constructor() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.size = Math.random() * 3 + 1;
+                this.speedX = Math.random() * 1 - 0.5;
+                this.speedY = Math.random() * 1 - 0.5;
+                this.color = `rgba(79,70,229,${Math.random() * 0.5 + 0.3})`; // accent color
+            }
+
+            update() {
+                this.x += this.speedX;
+                this.y += this.speedY;
+
+                if (this.x > canvas.width || this.x < 0) this.speedX *= -1;
+                if (this.y > canvas.height || this.y < 0) this.speedY *= -1;
+            }
+
+            draw() {
+                ctx.fillStyle = this.color;
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        function initParticles() {
+            particlesArray = [];
+            let numberOfParticles = (canvas.width * canvas.height) / 15000; // density
+            for (let i = 0; i < numberOfParticles; i++) {
+                particlesArray.push(new Particle());
+            }
+        }
+        initParticles();
+
+        function animateParticles() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            particlesArray.forEach(p => {
+                p.update();
+                p.draw();
+            });
+            requestAnimationFrame(animateParticles);
+        }
+        animateParticles();
+    </script>
+    
+    <script>
+        // Select the toggler button and menu
+        const toggler = document.querySelector('.navbar-toggler');
+        const navMenu = document.querySelector('.nav-menu');
+
+        // Click event
+        toggler.addEventListener('click', () => {
+            navMenu.classList.toggle('show');   // toggle menu visibility
+            toggler.classList.toggle('open');   // animate hamburger to X
+        });
+
+        // Optional: close menu when a link is clicked (good UX on mobile)
+        navMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('show');
+                toggler.classList.remove('open');
+            });
+        });
+
+    </script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const submitBtn = document.getElementById("contact-submit");
+            const successBox = document.getElementById("success-box");
+
+            submitBtn.addEventListener("click", () => {
+                const name = document.getElementById("name").value.trim();
+                const email = document.getElementById("email").value.trim();
+                const message = document.getElementById("message").value.trim();
+
+                if (!name || !email || !message) {
+                    alert("Please fill in all fields.");
+                    return;
+                }
+
+                // --- 1. SHOW SUCCESS ANIMATION ---
+                successBox.classList.remove("hidden");
+                setTimeout(() => successBox.classList.add("show"), 20);
+
+                setTimeout(() => {
+                    successBox.classList.remove("show");
+                    setTimeout(() => successBox.classList.add("hidden"), 300);
+                }, 3000);
+
+                // --- 2. OPEN MAIL APP USING MAILTO ---
+                const mailtoLink =
+                    "mailto:lilianmatthew932@gmail.com"
+                    + "?subject=" + encodeURIComponent("New message from " + name)
+                    + "&body=" +
+                    encodeURIComponent(
+                        "Name: " + name + "\n" +
+                        "Email: " + email + "\n\n" +
+                        "Message:\n" + message
+                    );
+
+                window.location.href = mailtoLink;
+
+                // Optional: clear form
+                document.getElementById("name").value = "";
+                document.getElementById("email").value = "";
+                document.getElementById("message").value = "";
+            });
+        });
+    </script>
+
+
+</body>
+
+</html>
