@@ -516,3 +516,65 @@ document.getElementById("contact-form").addEventListener("submit", function(e) {
   transform: rotate(-45deg);
   top: 0;
 }
+
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 991px) {
+    .navbar-toggler {
+        display: flex;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(14px);
+        flex-direction: column;
+        align-items: center;
+        padding: 30px 0;
+        gap: 1.8rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .nav-menu.show {
+        display: flex;
+    }
+
+    .nav-actions {
+        display: none !important;
+    }
+
+    /* Optional: bigger touch targets on mobile */
+    .nav-menu a {
+        font-size: 1.1rem;
+        padding: 10px 20px;
+    }
+}
+
+/* Desktop: ensure everything shows correctly */
+@media (min-width: 992px) {
+    .nav-menu {
+        display: flex !important;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+UHJY7CAMA9BW984AH5N4YQXC
